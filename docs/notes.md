@@ -11,3 +11,4 @@ timestamp: 2026-07-06T00:00:00Z
 
 - `index.html` embeds CSS and page data in one file, which keeps deployment simple but makes diffs larger.
 - Avoid adding a build pipeline unless the site grows beyond simple manual maintenance.
+- GitHub Pages deployment is inferred from the repository name; confirm settings in GitHub before changing deployment assumptions.
